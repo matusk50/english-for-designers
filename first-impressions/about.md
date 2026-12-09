@@ -12,7 +12,7 @@ SideNote is a media channel for Gen Z and Gen Alpha in Slovakia and the Czech Re
 
 As co-founder, I take care of growth and partnerships. I talk to brands, festivals and music labels, plan collaborations, and make sure SideNote looks and sounds like itself everywhere. Because I'm a designer, I also touch the visuals: from print projects to social media.
 
-Outside SideNote, I work on TikTok content at Notino and as a graphic designer at Ecomail. I study Graphic and Media Design at VŠKK in Prague, now in my final year.
+Outside SideNote, I work as a graphic designer at Ecomail and study Graphic and Media Design at VŠKK in Prague, now in my final year.
 
 ## Where I come from
 
