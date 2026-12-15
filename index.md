@@ -1,5 +1,7 @@
 # English for Designers
 
+**[About me](about.html)**: who I am, in short.
+
 ## Projects
 
 - [First Impressions: business card, handshake and about me](first-impressions/)
