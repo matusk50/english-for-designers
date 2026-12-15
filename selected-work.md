@@ -11,8 +11,8 @@ Three projects I'm proud of, and why they matter.
 ## SOŠV at Grape 2025
 
 <div style="display:flex;gap:10px;margin:24px 0;">
-<img src="assets/sosv-1.jpg" alt="The SOŠV festival zone at Grape 2025" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;display:block;">
-<img src="assets/sosv-2.jpg" alt="Visitors at the photo wall" style="flex:1 1 0;min-width:0;width:100%;height:auto;display:block;">
+<img src="assets/work-sosv-1.jpg" alt="The SOŠV festival zone at Grape 2025" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
+<img src="assets/work-sosv-2.jpg" alt="Visitors at the photo wall" style="flex:1 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
 </div>
 
 **What:** A festival zone for the Slovak Olympic and Sports Committee at Grape 2025. I designed the whole visual concept: a photo wall, a frame for printed photos, a prize wheel, sports cut-out banners, an info board, a contest card and a photo booth prop.
@@ -26,8 +26,8 @@ Three projects I'm proud of, and why they matter.
 ## Botler
 
 <div style="display:flex;gap:10px;margin:24px 0;">
-<img src="assets/botler-2.jpg" alt="Botler brochure" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;display:block;">
-<img src="assets/botler-1.jpg" alt="Botler bottle return machine with the new wrap" style="flex:1 1 0;min-width:0;width:100%;height:auto;display:block;">
+<img src="assets/work-botler-2.jpg" alt="Botler brochure" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
+<img src="assets/work-botler-1.jpg" alt="Botler bottle return machine with the new wrap" style="flex:1 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
 </div>
 
 **What:** Bold, playful wraps that make bottle return machines impossible to miss, plus the brand system around them: website, brochures and banners. Made at Hello Studio.
@@ -41,8 +41,8 @@ Three projects I'm proud of, and why they matter.
 ## JAN SOCIÉTÉ
 
 <div style="display:flex;gap:10px;margin:24px 0;">
-<img src="assets/jan-1.jpg" alt="The two printed parts, JAN and SOCIÉTÉ" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;display:block;">
-<img src="assets/jan-2.jpg" alt="An inside spread of the publication" style="flex:1 1 0;min-width:0;width:100%;height:auto;display:block;">
+<img src="assets/work-jan-1.jpg" alt="The two printed parts, JAN and SOCIÉTÉ" style="flex:2.08 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
+<img src="assets/work-jan-2.jpg" alt="An inside spread of the publication" style="flex:1 1 0;min-width:0;width:100%;height:auto;object-fit:cover;display:block;">
 </div>
 
 **What:** An editorial publication system for the fashion brand JAN SOCIÉTÉ (formerly Jan Černý), made during my Erasmus. It has two parts: JAN, a photo lookbook from the 2023 to 2025 shows, and SOCIÉTÉ, a raw zine that shows the less polished, more commercial side of the brand.
