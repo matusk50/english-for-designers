@@ -2,6 +2,8 @@
 
 **[About me](about.html)**: who I am, in short.
 
+**[Selected work](selected-work.html)**: three projects I'm proud of, and why they matter.
+
 ## Projects
 
 - [First Impressions: business card, handshake and about me](first-impressions/)
